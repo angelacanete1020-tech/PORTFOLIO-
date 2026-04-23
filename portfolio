@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #ffffff;
+            color: #333;
+        }
+
+        /* Header (PURPLE) */
+        header {
+            background-color: #8a2be2;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #ffffff;
+            text-align: center;
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        nav a {
+            color: #333;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #8a2be2;
+        }
+
+        /* Section */
+        section {
+            padding: 40px 20px;
+        }
+
+        /* Headings */
+        h2 {
+            text-align: center;
+        }
+
+        /* Lists */
+        ul {
+            max-width: 400px;
+            margin: auto;
+        }
+
+        li {
+            padding: 5px;
+        }
+
+        /* Project Box */
+        .project {
+            border: 1px solid #ddd;
+            padding: 10px;
+            margin: 10px auto;
+            max-width: 500px;
+            text-align: center;
+        }
+
+        .project a {
+            text-decoration: none;
+            color: #333;
+        }
+
+        .project a:hover {
+            color: #8a2be2;
+        }
+
+        /* Form */
+        form {
+            max-width: 400px;
+            margin: auto;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid #ccc;
+        }
+
+        input[type="submit"] {
+            background-color: #8a2be2;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #6f1fc7;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #ffffff;
+            text-align: center;
+            padding: 15px;
+            border-top: 1px solid #ddd;
+        }
+
+        /* Image */
+        img {
+            width: 150px;
+            border-radius: 50%;
+            margin-top: 10px;
+            border: 3px solid white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>ANGELA CAÑETE</h1>
+        <p>
+            I am a first-year student currently studying at Cordova Public College.
+            I am taking up Information Technology and have a growing interest in programming.
+            I’m still learning the basics, but I enjoy exploring how code works, fixing small errors,
+            and creating simple projects that help me understand programming better.
+        </p>
+
+        <img src="https://uploads.onecompiler.io/44enn2ugd/44f2fqjrd/31ef3b91-f632-4a55-b83e-c676cc0e8503.jfif" alt="Angela Cañete">
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- About -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p style="text-align:center; max-width:600px; margin:auto;">
+            This part of my portfolio talks about me as a BSIT student, shares my passion in programming
+            and learning skills step by step. It also shows my personality through my hobbies and favorite quotes.
+        </p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Basic C# Programming</li>
+            <li>Basic Web Design</li>
+        </ul>
+    </section>
+
+    <!-- Hobbies & Quotes -->
+    <section>
+        <h2>More About Me</h2>
+
+        <h3 style="text-align:center;">My Hobbies</h3>
+        <ul>
+            <li>Watching K-dramas</li>
+            <li>Playing online games</li>
+            <li>Listening to music</li>
+            <li>Practicing coding</li>
+        </ul>
+
+        <h3 style="text-align:center;">My Favorite Quotes</h3>
+        <ul>
+            <li>“Small steps every day lead to big results.”</li>
+            <li>“Behind every website is a student who once started with ‘Hello World.’”</li>
+        </ul>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="project">
+            <a href="https://github.com/angelacanete1020-tech/Study-Load-" target="_blank">Study Load</a>
+        </div>
+
+        <div class="project">
+            <a href="https://github.com/angelacanete1020-tech/class-schedule" target="_blank">Class Schedule</a>
+        </div>
+
+        <div class="project">
+            <a href="https://github.com/angelacanete1020-tech/mini-website" target="_blank">Mini Website</a>
+        </div>
+
+        <div class="project">
+            <a href="https://github.com/angelacanete1020-tech/Working-with-Links-Images-Multimedia" target="_blank">
+                Links, Images & Multimedia
+            </a>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Your Message"></textarea>
+            <input type="submit" value="Send Message">
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Web Portfolio | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
